@@ -1,0 +1,10 @@
+{
+  "name": "BrainTrail",
+  "short_name": "BrainTrail",
+  "description": "Logic puzzles for ages 8-15. Offline-first, no ads, no chat, nickname only.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#2563eb",
+  "icons": []
+}
