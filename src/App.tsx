@@ -68,7 +68,7 @@ export default function App() {
 
   const progress = useMemo(
     () => (profile ? loadProgress(profile.ageBand) : null),
-    [profile, stats.totalSolved],
+    [profile],
   );
   const dailyPlan = useMemo(() => getDailyPuzzlePlan(daily.date), [daily.date]);
   const plugins = useMemo(() => listPuzzlePlugins(), []);
