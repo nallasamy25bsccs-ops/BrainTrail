@@ -16,7 +16,8 @@ export function todayKey(now = new Date()): string {
 
 export function getDailyPuzzlePlan(date = todayKey()): { id: string; type: PuzzleType; seed: string }[] {
   const rng = createRng(`daily:${date}`);
-  const types: PuzzleType[] = shuffle(['sudoku', 'pattern', 'riddle', 'maze'], rng).slice(0, 3);
+  const pool: PuzzleType[] = ['sudoku', 'pattern', 'riddle', 'maze'];
+  const types: PuzzleType[] = shuffle(pool, rng).slice(0, 3);
   return types.map((type, idx) => ({
     id: `${date}-${idx}-${type}`,
     type,
